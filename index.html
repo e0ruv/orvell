@@ -1,0 +1,374 @@
+<!doctype html>
+<html lang="en" data-currency="USD">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ORVELL — DROP 01 / LIQUID CHROME</title>
+<meta name="description" content="ORVELL is a Seoul-based streetwear label. Drop 01, Liquid Chrome: heavyweight hoodies, oversized tees, a chromed cap and a wordmark back-print zip-up built around the interlocking link emblem. Worldwide shipping.">
+<meta name="theme-color" content="#070708">
+<meta property="og:title" content="ORVELL — DROP 01 / LIQUID CHROME">
+<meta property="og:description" content="Heavyweight streetwear, cast in mirrored silver. Four pieces. Seoul to worldwide.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/web/hoodie-link.jpg">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="preload" as="image" href="assets/web/hoodie-link.jpg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<a class="skip-link" href="#shop">Skip to shop</a>
+
+<!-- ─────────── announcement ─────────── -->
+<div class="announce" aria-label="Store announcement">
+  <div class="announce-track">
+    <span>FREE WORLDWIDE SHIPPING OVER $200</span><span class="sep">✳</span>
+    <span>DROP 01 — LIQUID CHROME / LIVE NOW</span><span class="sep">✳</span>
+    <span>SEOUL 03755 → WORLDWIDE</span><span class="sep">✳</span>
+    <span>FREE WORLDWIDE SHIPPING OVER $200</span><span class="sep">✳</span>
+    <span>DROP 01 — LIQUID CHROME / LIVE NOW</span><span class="sep">✳</span>
+    <span>SEOUL 03755 → WORLDWIDE</span><span class="sep">✳</span>
+  </div>
+</div>
+
+<!-- ─────────── header ─────────── -->
+<header class="site-head" id="siteHead">
+  <div class="head-inner">
+    <a class="brand" href="#top" aria-label="ORVELL home">
+      <img class="brand-mark" src="assets/emblem.webp" alt="" width="42" height="27">
+      <span class="brand-word">ORVELL</span>
+    </a>
+
+    <nav class="nav" aria-label="Primary">
+      <a href="#shop">Shop</a>
+      <a href="#lookbook">Lookbook</a>
+      <a href="#info">Info</a>
+    </nav>
+
+    <div class="head-tools">
+      <div class="currency" role="group" aria-label="Currency selector">
+        <button type="button" data-cur="USD" aria-label="US Dollar" aria-pressed="true"><span class="cur-code">USD</span><span class="cur-sym">$</span></button>
+        <button type="button" data-cur="EUR" aria-label="Euro" aria-pressed="false"><span class="cur-code">EUR</span><span class="cur-sym">€</span></button>
+        <button type="button" data-cur="GBP" aria-label="Pound Sterling" aria-pressed="false"><span class="cur-code">GBP</span><span class="cur-sym">£</span></button>
+      </div>
+      <button class="bag-btn" id="bagBtn" type="button" aria-haspopup="dialog" aria-controls="bagDrawer">
+        BAG&nbsp;(<span id="bagCount">0</span>)
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ─────────── hero ─────────── -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="hero-glow" aria-hidden="true"></div>
+    <div class="hero-media" aria-hidden="true">
+      <img src="assets/web/hoodie-link.jpg" alt="" fetchpriority="high">
+    </div>
+    <div class="hero-inner">
+      <p class="eyebrow"><span class="pip"></span>DROP 01 — SEOUL / 2026</p>
+      <h1 class="hero-title" id="heroTitle">
+        <span>LIQUID</span>
+        <span class="chrome-text">CHROME</span>
+      </h1>
+      <p class="hero-sub">
+        Four heavyweight pieces, garment-dyed in washed black and struck
+        with a single mirrored link. Built to outlive the season.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-solid" href="#shop">Explore Drop <span class="arrow" aria-hidden="true">↗</span></a>
+        <a class="btn btn-ghost" href="#lookbook">Lookbook</a>
+      </div>
+      <dl class="hero-meta">
+        <div><dt>Pieces</dt><dd>04</dd></div>
+        <div><dt>Weight</dt><dd>480<span>gsm</span></dd></div>
+        <div><dt>Ships</dt><dd>Worldwide</dd></div>
+      </dl>
+    </div>
+    <span class="hero-side" aria-hidden="true">ORVELL® — DROP 01 — LIQUID CHROME</span>
+  </section>
+
+  <!-- ─────────── ticker ─────────── -->
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-track">
+      <span>ORVELL</span><span class="tk">✳</span><span>LIQUID CHROME</span><span class="tk">✳</span>
+      <span>HEAVYWEIGHT ONLY</span><span class="tk">✳</span><span>SEOUL</span><span class="tk">✳</span>
+      <span>ORVELL</span><span class="tk">✳</span><span>LIQUID CHROME</span><span class="tk">✳</span>
+      <span>HEAVYWEIGHT ONLY</span><span class="tk">✳</span><span>SEOUL</span><span class="tk">✳</span>
+    </div>
+  </div>
+
+  <!-- ─────────── shop ─────────── -->
+  <section class="shop" id="shop" aria-labelledby="shopTitle">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow"><span class="pip"></span>Drop 01</p>
+        <h2 class="section-title" id="shopTitle">The Pieces</h2>
+      </div>
+      <p class="section-note">04 items — limited first run<br>Made to order, dispatched in 3–5 days</p>
+    </div>
+
+    <div class="grid" id="productGrid"><!-- rendered by app.js --></div>
+
+    <div class="shop-foot">
+      <span>01 — 04</span>
+      <span>All prices in <b id="footCur">USD</b>. Duties calculated at checkout.</span>
+      <a href="#info" class="link-u">Sizing &amp; fabric guide ↗</a>
+    </div>
+  </section>
+
+  <!-- ─────────── statement ─────────── -->
+  <section class="statement" aria-label="Brand statement">
+    <p class="statement-quote">
+      <span class="chrome-text">“</span>Not a logo.<br>A link&nbsp;—<br>the piece that<br>holds the rest.
+    </p>
+    <p class="statement-body">
+      ORVELL started in a Seoul studio with one question: what does weight feel like
+      when it turns to light? The answer was a single interlocking form, poured in
+      mirror silver, printed heavy enough to catch every light in the room.
+    </p>
+  </section>
+
+  <!-- ─────────── lookbook ─────────── -->
+  <section class="lookbook" id="lookbook" aria-labelledby="lbTitle">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow"><span class="pip"></span>Lookbook</p>
+        <h2 class="section-title" id="lbTitle">After Hours</h2>
+      </div>
+      <p class="section-note">Shot in Seoul, November 2026<br>Concrete, sodium light, chrome</p>
+    </div>
+
+    <div class="lb-grid">
+      <figure class="lb-a">
+        <img src="assets/web/zipup-link.jpg" alt="ORVELL LINK HEAVY ZIP-UP, back view, ORVELL wordmark print" loading="lazy">
+        <figcaption><span>Look 01</span><span>HEAVY ZIP-UP — BACK</span></figcaption>
+      </figure>
+      <figure class="lb-b">
+        <img src="assets/web/tee-link.jpg" alt="ORVELL LINK OVERSIZED TEE with a small chrome link print on the left chest" loading="lazy">
+        <figcaption><span>Look 02</span><span>LINK OVERSIZED TEE</span></figcaption>
+      </figure>
+      <figure class="lb-c">
+        <img src="assets/web/cap-link.jpg" alt="ORVELL CHROME EMBROIDERED CAP with metallic link embroidery" loading="lazy">
+        <figcaption><span>Look 03</span><span>CHROME EMBROIDERED CAP</span></figcaption>
+      </figure>
+
+      <div class="lb-text">
+        <p class="lb-kicker">Manifesto</p>
+        <h3>Worn heavy.<br>Read quiet.</h3>
+        <p>
+          The emblem is the only decoration. No seasonal graphics, no colour of the
+          month — one form, repeated small across the collection, and a single quiet
+          wordmark across the back of the zip-up.
+        </p>
+        <ul class="lb-list">
+          <li><span>Fabric</span>480gsm French terry · 240gsm combed cotton</li>
+          <li><span>Finish</span>Garment-dyed washed black</li>
+          <li><span>Print</span>Metallic chrome link, matte-cured · silver ORVELL wordmark on the zip-up</li>
+        </ul>
+        <a class="btn btn-ghost" href="#shop">Shop the drop</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─────────── info ─────────── -->
+  <section class="info" id="info" aria-labelledby="infoTitle">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow"><span class="pip"></span>Info</p>
+        <h2 class="section-title" id="infoTitle">Before You Order</h2>
+      </div>
+    </div>
+
+    <div class="info-grid">
+      <article class="info-card">
+        <h3>Shipping</h3>
+        <p>Free worldwide shipping on orders over $200. Under that, a flat rate of $12 is added at checkout.</p>
+        <ul>
+          <li>Made to order — dispatched in 3–5 business days</li>
+          <li>US 5–8 days · EU 6–10 days · Asia 4–7 days</li>
+          <li>Tracked door-to-door, duties prepaid on most routes</li>
+        </ul>
+      </article>
+      <article class="info-card">
+        <h3>Sizing</h3>
+        <p>Everything is cut boxy and long. If you want it oversized, take your usual size; if you want it clean, size down.</p>
+        <ul>
+          <li>Hoodie / Zip-up — S–XL, chest 116–132cm</li>
+          <li>Tee — S–XL, chest 104–124cm</li>
+          <li>Cap — one size, adjustable strap 54–60cm</li>
+        </ul>
+      </article>
+      <article class="info-card">
+        <h3>Care</h3>
+        <p>Wash cold, inside out, with like colours. Hang dry. Do not iron over the print.</p>
+        <ul>
+          <li>Garment-dyed fabric softens with wear</li>
+          <li>Chrome print: matte-cured, no cracking</li>
+          <li>Cap: spot clean only, reshape while damp</li>
+        </ul>
+      </article>
+    </div>
+
+    <div class="info-strip">
+      <div><span>01</span><b>Made to order</b><em>Nothing sits in a warehouse.</em></div>
+      <div><span>02</span><b>Worldwide</b><em>Seoul to 40+ countries.</em></div>
+      <div><span>03</span><b>Secure</b><em>Card, PayPal, Apple Pay.</em></div>
+    </div>
+  </section>
+</main>
+
+<!-- ─────────── footer ─────────── -->
+<footer class="site-foot">
+  <div class="foot-top">
+    <div class="foot-brand">
+      <img src="assets/emblem.webp" alt="" width="64" height="41">
+      <p>ORVELL<br><span>Seoul — Worldwide</span></p>
+    </div>
+    <div class="foot-cols">
+      <div class="foot-col">
+        <h4>Shop</h4>
+        <a href="#shop">Drop 01</a>
+        <a href="#lookbook">Lookbook</a>
+        <a href="#info">Sizing</a>
+      </div>
+      <div class="foot-col">
+        <h4>Help</h4>
+        <a href="#info">Shipping</a>
+        <a href="#info">Returns</a>
+        <a href="#info">Contact</a>
+      </div>
+      <div class="foot-col foot-news">
+        <h4>First access</h4>
+        <p>Drop 02 lands in February. Get the link before it goes public.</p>
+        <form id="newsForm" class="news-form" novalidate>
+          <label class="sr-only" for="newsEmail">Email address</label>
+          <input id="newsEmail" type="email" name="email" placeholder="EMAIL ADDRESS" autocomplete="email" required>
+          <button type="submit" aria-label="Subscribe">↗</button>
+        </form>
+        <p class="news-msg" id="newsMsg" role="status"></p>
+      </div>
+    </div>
+  </div>
+  <div class="foot-bottom">
+    <span>© 2026 ORVELL. All rights reserved.</span>
+    <span class="foot-pay" aria-label="Accepted payments">VISA · MASTERCARD · AMEX · PAYPAL · APPLE PAY</span>
+    <span>Prices in <b id="footCur2">USD</b></span>
+  </div>
+  <p class="proto-note">
+    Design prototype — ORVELL is not trading yet. Checkout is not connected; the storefront is
+    built ready for Shopify + Printful print-on-demand fulfilment.
+  </p>
+</footer>
+
+<!-- ─────────── quick view dialog ─────────── -->
+<div class="modal" id="quickview" role="dialog" aria-modal="true" aria-labelledby="qvName" hidden>
+  <div class="modal-panel modal-qv">
+    <button class="modal-close" type="button" data-close aria-label="Close quick view">✕</button>
+    <div class="qv-media"><img id="qvImg" src="" alt=""></div>
+    <div class="qv-body">
+      <p class="eyebrow" id="qvKicker"></p>
+      <h2 class="qv-name" id="qvName"></h2>
+      <p class="qv-price" id="qvPrice" data-fmt="int"></p>
+      <p class="qv-desc" id="qvDesc"></p>
+
+      <div class="qv-spec" id="qvSpec"></div>
+
+      <div class="qv-size">
+        <div class="qv-size-head"><span>Size</span><button class="link-u" type="button" data-sizeguide>Size guide ↗</button></div>
+        <div class="size-row" id="qvSizes" role="group" aria-label="Choose a size"></div>
+        <p class="size-err" id="sizeErr" role="alert" hidden>Select a size first.</p>
+      </div>
+
+      <button class="btn btn-solid btn-wide" type="button" id="qvAdd">Add to bag <span class="arrow" aria-hidden="true">↗</span></button>
+
+      <ul class="qv-facts">
+        <li>Free worldwide shipping over $200</li>
+        <li>Dispatched in 3–5 business days</li>
+        <li>Made to order in Seoul</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- ─────────── bag drawer ─────────── -->
+<div class="drawer-scrim" id="drawerScrim" hidden></div>
+<aside class="drawer" id="bagDrawer" role="dialog" aria-modal="true" aria-labelledby="bagTitle" hidden>
+  <header class="drawer-head">
+    <h2 id="bagTitle">Bag <span id="bagTitleCount">(0)</span></h2>
+    <button class="modal-close" type="button" data-close aria-label="Close bag">✕</button>
+  </header>
+
+  <div class="ship">
+    <p class="ship-line" id="shipLine">Add $200.00 for free worldwide shipping</p>
+    <div class="ship-bar"><span id="shipFill" style="width:0%"></span></div>
+  </div>
+
+  <div class="drawer-items" id="bagItems"><!-- rendered --></div>
+  <div class="drawer-extra" id="bagExtra" hidden>
+    <p class="de-title">The fine print</p>
+    <ul>
+      <li><span>Delivery</span>Made to order · 3–5 days</li>
+      <li><span>Returns</span>30 days, unworn</li>
+      <li><span>Duties</span>Prepaid on most routes</li>
+    </ul>
+  </div>
+  <div class="drawer-empty" id="bagEmpty">
+    <img src="assets/emblem.webp" alt="" width="80" height="52">
+    <p>Your bag is empty.</p>
+    <button class="btn btn-ghost" type="button" data-close>Browse the drop</button>
+  </div>
+
+  <footer class="drawer-foot">
+    <div class="row"><span>Subtotal</span><b id="bagSubtotal">$0.00</b></div>
+    <div class="row small"><span>Shipping</span><span id="bagShip">Calculated at checkout</span></div>
+    <button class="btn btn-solid btn-wide" type="button" id="checkoutBtn">Checkout <span class="arrow" aria-hidden="true">↗</span></button>
+    <p class="drawer-note">Taxes &amp; duties included on most routes. Prototype — no payment is taken.</p>
+  </footer>
+</aside>
+
+<!-- ─────────── checkout notice ─────────── -->
+<div class="modal" id="notice" role="dialog" aria-modal="true" aria-labelledby="noticeTitle" hidden>
+  <div class="modal-panel modal-notice">
+    <button class="modal-close" type="button" data-close aria-label="Close">✕</button>
+    <p class="eyebrow"><span class="pip"></span>Prototype</p>
+    <h2 id="noticeTitle">Checkout is a demo.</h2>
+    <p>
+      This storefront is a design prototype. No payment is taken and no order is placed.
+      The cart, currency and product flow are built to drop straight into
+      <b>Shopify + Printful</b>, so orders would be printed and shipped from a local
+      facility in the customer's region.
+    </p>
+    <div class="notice-rows">
+      <div><span>Items</span><b id="noticeItems">0</b></div>
+      <div><span>Subtotal</span><b id="noticeTotal">$0.00</b></div>
+      <div><span>Fulfilment</span><b>POD — US / EU / KR</b></div>
+    </div>
+    <button class="btn btn-solid btn-wide" type="button" data-close>Back to the drop</button>
+  </div>
+</div>
+
+<!-- ─────────── size guide ─────────── -->
+<div class="modal" id="sizeguide" role="dialog" aria-modal="true" aria-labelledby="sgTitle" hidden>
+  <div class="modal-panel modal-notice">
+    <button class="modal-close" type="button" data-close aria-label="Close size guide">✕</button>
+    <p class="eyebrow"><span class="pip"></span>Fit</p>
+    <h2 id="sgTitle">Size guide</h2>
+    <table class="size-table">
+      <thead><tr><th>Size</th><th>Chest</th><th>Length</th><th>Sleeve</th></tr></thead>
+      <tbody>
+        <tr><td>S</td><td>116 cm</td><td>68 cm</td><td>60 cm</td></tr>
+        <tr><td>M</td><td>121 cm</td><td>71 cm</td><td>62 cm</td></tr>
+        <tr><td>L</td><td>126 cm</td><td>74 cm</td><td>64 cm</td></tr>
+        <tr><td>XL</td><td>132 cm</td><td>77 cm</td><td>66 cm</td></tr>
+      </tbody>
+    </table>
+    <p>Measured flat, garment only. Cut boxy — the chest runs 8–12cm wider than a standard fit.</p>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="app.js"></script>
+</body>
+</html>
